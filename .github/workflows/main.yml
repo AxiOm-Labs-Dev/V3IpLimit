@@ -1,4 +1,4 @@
-name: Build and Upload V2IpLimit
+name: Build V3IpLimit
 
 on:
   push:
