@@ -1,0 +1,16 @@
+# Secrets
+.env
+config.json
+config.json.bak*
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Build artifacts
+build/
+*.bin
+*.exe
+*.output
