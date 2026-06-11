@@ -97,6 +97,6 @@ MIT — same as the original [V2IpLimit](https://github.com/houshmand-2005/V2IpL
 Copyright (c) 2023 Houshmand  
 Copyright (c) 2025–2026 V3IpLimit contributors
 
----
+----
 
 **Original project:** [github.com/houshmand-2005/V2IpLimit](https://github.com/houshmand-2005/V2IpLimit)
